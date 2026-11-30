@@ -1,68 +1,79 @@
-# Pavley Mousa Portfolio
+# Pavley Mousa — Personal Portfolio
 
-A responsive personal portfolio built with semantic HTML, CSS, and vanilla JavaScript.
+[![Quality](https://img.shields.io/github/actions/workflow/status/pavley-mousa/codealpha_tasks/quality.yml?branch=main&label=quality)](https://github.com/pavley-mousa/codealpha_tasks/actions/workflows/quality.yml)
+![HTML5](https://img.shields.io/badge/HTML5-markup-orange?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-styling-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-F7DF1E?logo=javascript&logoColor=111827)
 
-## Features
+A responsive, bilingual personal portfolio built with semantic HTML, CSS, and vanilla JavaScript. It includes a browser-based content manager that lets the owner update portfolio content without editing source files.
 
-- Responsive desktop, tablet, and mobile layout
-- **Arabic / English** language switch with full RTL support
-- **Full portfolio control panel** stored in localStorage
-- Editable site identity, subtitle, logo, accent color, Hero, About, Contact, email, location, social links, theme, and footer
-- **Skills manager** — add, edit, delete, and reorder skills in both languages
-- **Projects manager** — add, edit, delete, reorder, feature/unfeature projects, edit tech stacks, URLs, icons, labels, and notes in both languages
-- **Training manager** — add, edit, delete, and reorder training/certification/community entries in both languages
-- Draft changes stay inside the settings panel until **Save changes**
-- Reset restores the complete default portfolio content and settings
-- Dark / light theme
-- Accessible mobile navigation with Escape support
-- Active section highlighting while scrolling
-- Scroll progress indicator
-- Responsive reveal animations with reduced-motion support
-- Clipboard email action with browser fallback
-- Back-to-top control
-- SEO and Open Graph metadata that follow the selected language
-- Custom SVG favicon
+## Highlights
 
-## Featured projects
+- **Bilingual experience:** English and Arabic interfaces with right-to-left layout support.
+- **Editable portfolio content:** Update the site identity, introduction, contact details, theme, and footer.
+- **Skills manager:** Add, edit, remove, and reorder skills in both languages.
+- **Projects manager:** Manage project descriptions, technologies, links, labels, and featured status.
+- **Training manager:** Organize training, certifications, and community entries.
+- **Local draft workflow:** Review changes before saving them.
+- **Responsive design:** Layouts for desktop, tablet, and mobile screens.
+- **Accessibility details:** Keyboard-friendly navigation, Escape-key support, and reduced-motion handling.
+- **Theme support:** Dark and light modes.
+- **Metadata:** Language-aware SEO and Open Graph metadata.
 
-- **Bevo Stickers** — https://github.com/pavley-mousa/Bevo-stickers
-- **Music Player** — https://github.com/pavley-mousa/codealpha_tasks_Music_Player
-- **Image Gallery** — https://github.com/pavley-mousa/codealpha_tasks_image_gallery
-- **Interactive Calculator** — portfolio practice project
+## Technology Stack
 
-## How content control works
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Font Awesome
+- Google Fonts
+- Browser `localStorage`
 
-Open the **gear icon** in the top navigation.
+## Project Structure
 
-General settings control the site identity and page-level text. The Content Manager then lets you switch between **Skills**, **Projects**, and **Training** and manage each item with **Add, Edit, Delete, Move Up, and Move Down**.
-
-All data is stored in the visitor's browser with `localStorage`. This is a client-side portfolio control system, not a secure server-side admin dashboard.
-
-## Tech stack
-
-HTML5  
-CSS3  
-Vanilla JavaScript  
-Font Awesome  
-Google Fonts
-
-## Run locally
-
-Open `index.html` in a browser, or serve the folder with a static web server such as VS Code Live Server.
-
-## Syntax check
-
-```bash
-npm test
+```text
+.
+├── index.html       # Portfolio structure and content sections
+├── style.css        # Responsive design system
+├── script.js        # Interactions, bilingual content, and content manager
+├── favicon.svg      # Custom browser icon
+├── 404.html         # Not-found page
+└── package.json     # JavaScript syntax-check command
 ```
 
-The test script runs Node's built-in JavaScript syntax checker. No npm dependencies are required.
+## Run Locally
 
-## Project structure
+No build step or application dependencies are required.
 
-- `index.html` — page structure, portfolio sections, and settings UI
-- `style.css` — responsive visual system and content-manager styling
-- `script.js` — bilingual content, persistence, CRUD/reordering, navigation, theme, scrolling UI, and clipboard logic
-- `favicon.svg` — custom favicon
-- `404.html` — fallback page
-- `package.json` — syntax-check script
+```bash
+git clone https://github.com/pavley-mousa/codealpha_tasks.git
+cd codealpha_tasks
+
+# Validate JavaScript syntax
+npm test
+
+# Serve the site locally
+python -m http.server 8000
+```
+
+Open [http://localhost:8000](http://localhost:8000) in your browser.
+
+You can also open `index.html directly, although using a local server is recommended.
+
+## Content Storage
+
+The content manager stores edits in the visitor's browser using `localStorage`. This is a client-side convenience feature, not a secure server-side administration system. Changes are local to the browser and device where they are saved.
+
+## Validation
+
+The repository includes a GitHub Actions workflow that runs the JavaScript syntax check on pushes and pull requests targeting `main`.
+
+## Notes
+
+- This is a static frontend project; it does not use a backend or database.
+- External fonts and icon assets are loaded from their respective CDNs.
+- The content manager is intended for local browser-based editing.
+
+---
+
+**Author:** [Pavley Mousa](https://github.com/pavley-mousa)
