@@ -7,6 +7,12 @@
 
 A responsive, bilingual personal portfolio built with semantic HTML, CSS, and vanilla JavaScript. It includes a browser-based content manager that lets the owner update portfolio content without editing source files.
 
+## Live Demo
+
+**[Open the live portfolio](https://codealphatasks-rho.vercel.app/)**
+
+The production site is automatically updated from the `main` branch.
+
 ## Highlights
 
 - **Bilingual experience:** English and Arabic interfaces with right-to-left layout support.
@@ -48,17 +54,11 @@ No build step or application dependencies are required.
 ```bash
 git clone https://github.com/pavley-mousa/codealpha_tasks.git
 cd codealpha_tasks
-
-# Validate JavaScript syntax
 npm test
-
-# Serve the site locally
 python -m http.server 8000
 ```
 
 Open [http://localhost:8000](http://localhost:8000) in your browser.
-
-You can also open `index.html` directly, although using a local server is recommended.
 
 ## Content Storage
 
